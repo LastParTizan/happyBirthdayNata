@@ -1,10 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <title>Birthday Game</title>
+    <title>Birthday Game</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            margin: 0;
+            background: black;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            height: 100vh;
+        }
+        canvas {
+            border: 5px solid #39FF14;
+            box-shadow: 0 0 20px #39FF14;
+        }
+    </style>
 </head>
+
 <body>
-  <h1>Hello World!</h1>
+    <canvas id="gameCanvas" width="1280" height="720"></canvas>
+    <script src="game.js"></script>
 </body>
+
 </html>
