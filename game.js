@@ -366,6 +366,15 @@ function drawHUD() {
         700,
         hudY + 43
     );
+
+    // ===== Happy Birthday =====
+    ctx.fillStyle = "#66fff7";
+    ctx.font = "24px monospace";
+    ctx.fillText(
+        "Happy Birthday!",
+        950,
+        hudY + 43
+    );
 }
 
 function attack() {
